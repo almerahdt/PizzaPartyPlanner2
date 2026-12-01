@@ -61,7 +61,7 @@ int main() {
 
 // Purpose: Prints the three-line banner at the top of the receipt.
 // Inputs: None
-// Returns: None
+// Outputs: None
 
 void printBanner() {
     cout << "============================" << endl;
@@ -69,14 +69,16 @@ void printBanner() {
     cout << "============================" << endl;
 }
 
-
+// Purpose: Calculates the slices needed
+// Inputs: None
+// Outputs: None
 int calcSlicesNeeded(int guests, int slicesPerGuest) {
     return guests * slicesPerGuest;
 }
 
 // Purpose: Calculates the whole pizzas needed, rounding up for partial pizzas.
 // Inputs: slicesNeeded (int)
-// Returns: Whole pizzas to order (int)
+// Outputs: Whole pizzas to order (int)
 
 int calcPizzasNeeded(int slicesNeeded) {
     const double SLICES_PER_PIZZA = 8.0;
@@ -85,7 +87,7 @@ int calcPizzasNeeded(int slicesNeeded) {
 
 // Purpose: Calculates the cost of the pizzas before tax.
 // Inputs: pizzas (int), pricePerPizza (double)
-// Returns: Subtotal before tax (double)
+// Outputs: Subtotal before tax (double)
 
 double calcSubtotal(int pizzas, double pricePerPizza) {
     return pizzas * pricePerPizza;
@@ -93,7 +95,7 @@ double calcSubtotal(int pizzas, double pricePerPizza) {
 
 // Purpose: Calculates the 5% GST on a given subtotal.
 // Inputs: subtotal (double)
-// Returns: GST amount (double)
+// Outputs: GST amount (double)
 
 double calcGst(double subtotal) {
     const double GST_RATE = 0.05;
@@ -102,7 +104,7 @@ double calcGst(double subtotal) {
 
 // Purpose: Calculates each guest's equal share of the final total.
 // Inputs: total (double), guests (int)
-// Returns: Cost per guest (double)
+// Outputs: Cost per guest (double)
 
 double calcCostPerGuest(double total, int guests) {
     return total / guests;
@@ -110,7 +112,7 @@ double calcCostPerGuest(double total, int guests) {
 
 // Purpose: Prints a formatted receipt line with a label and dollar amount to two decimal places.
 // Inputs: label (string), amount (double)
-// Returns: None
+// Outputs: None
 
 void printMoneyLine(string label, double amount) {
     cout << fixed << setprecision(2);
